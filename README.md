@@ -12,6 +12,7 @@ Click a link to open it in Google Colab and run it with no install.
 | 第2話 いちばんカンタンな予測 / Ep. 2 The Simplest Forecast | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep02_ja.ipynb) | [Open in Colab](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep02_en.ipynb) |
 | 第3話 予測に点数をつける / Ep. 3 Scoring a Forecast | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep03_ja.ipynb) | [Open in Colab](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep03_en.ipynb) |
 | 第4話 株価はなぜ当てにくい？（ランダムウォーク） / Ep. 4 Random Walk | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep04_ja.ipynb) | [Open in Colab](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep04_en.ipynb) |
+| 第5話 平均とばらつき（平均・標準偏差） / Ep. 5 Mean and Spread | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep05_ja.ipynb) | （準備中 / coming soon） |
 
 ## 動かし方 / How to run
 
@@ -23,6 +24,7 @@ Click a link to open it in Google Colab and run it with no install.
 
 - コード: 本『Time Series Forecasting in Python』（Marco Peixeiro, Manning）の著者のリポジトリ [marcopeix/TimeSeriesForecastingInPython](https://github.com/marcopeix/TimeSeriesForecastingInPython) のコードを元に、みらいグラフが改変しました（2026）
 - Code: adapted by Mirai Graph (2026) from [marcopeix/TimeSeriesForecastingInPython](https://github.com/marcopeix/TimeSeriesForecastingInPython) by Marco Peixeiro, author of *Time Series Forecasting in Python* (Manning)
+- 第5話のコードは本のコードを使わず、みらいグラフが独自に書きました（データだけ上のリポジトリから読み込み） / The Ep. 5 code is Mirai Graph's own; only the data is loaded from the repository above
 - ライセンス / License: このリポジトリの中身（コードと説明文）はすべて Apache License 2.0 です / Everything in this repository (code and text) is under the Apache License 2.0（[LICENSE](LICENSE)）
 - Original code by Marco Peixeiro / Modifications © 2026 Mirai Graph
 - データはノートブックの中で、上のリポジトリから読み込みます。出典は各ノートブックの最後のセルに書いています / The data is loaded from the repository above inside each notebook; see the last cell of each notebook for data credits
