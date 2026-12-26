@@ -13,6 +13,7 @@ Click a link to open it in Google Colab and run it with no install.
 | 第3話 予測に点数をつける / Ep. 3 Scoring a Forecast | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep03_ja.ipynb) | [Open in Colab](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep03_en.ipynb) |
 | 第4話 株価はなぜ当てにくい？（ランダムウォーク） / Ep. 4 Random Walk | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep04_ja.ipynb) | [Open in Colab](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep04_en.ipynb) |
 | 第5話 平均とばらつき（平均・標準偏差） / Ep. 5 Mean and Spread | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep05_ja.ipynb) | [Open in Colab](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep05_en.ipynb) |
+| 第6話 「ふらふらしない」データ（定常性・差分） / Ep. 6 Stationarity and Differencing | [Colab で開く](https://colab.research.google.com/github/mirai-graph/notebooks/blob/main/ep06_ja.ipynb) | （英語版は準備中 / coming later） |
 
 ## 動かし方 / How to run
 
